@@ -1,0 +1,25 @@
+package com.mike.screenmatch.modelos;
+
+import com.mike.screenmatch.calculos.Clasificacion;
+
+public class Pelicula extends Titulo implements Clasificacion {
+    private String Director;
+
+
+    public String getDirector()
+    {
+        return Director;
+    }
+
+    public void setDirector(String director) {
+        Director = director;
+    }
+
+
+    @Override
+    public int getClasificacion() {
+        return (int) calculaMedia()/2;
+        //Aqui puedes poner tu regla de negocio
+    }
+}
+
